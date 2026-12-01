@@ -32,7 +32,7 @@ IBM HR Employee Attrition dataset (1,470 employee records)
 ## Key Insights
 - Overall attrition rate is **16.12%** (237 of 1,470 employees left)
 - **Overtime is a major driver:** employees working overtime have a **30.53%** attrition rate vs **10.44%** for those who don't (about 3x higher)
-- **Research & Development** has the most leavers (133), followed by Sales (92)
+- **Sales** has the highest department attrition rate (20.63%), followed by Human Resources (19.05%) and Research & Development (13.84%)
 - Employees aged **26-35** account for the most attrition (116 of 237)
 - About **69%** of leavers (163) were in the lowest salary band (up to 5K)
 
@@ -40,6 +40,7 @@ IBM HR Employee Attrition dataset (1,470 employee records)
 - Review overtime policies and workload, especially for high-risk groups
 - Focus retention efforts on younger employees (26-35)
 - Review compensation for the lowest salary band
+- Look into why attrition is highest in Sales and address it with targeted retention steps
 
 ## Files in this Repository
 | File | Description |
